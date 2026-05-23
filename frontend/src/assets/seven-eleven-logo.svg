@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title">
+  <title>7-Eleven logo</title>
+  <rect width="320" height="320" fill="#008044"/>
+  <path
+    d="M46 18h228c14 0 24 12 22 26l-23 222c-1 13-12 23-25 23h-61v21h-66v-21H72c-13 0-24-10-25-23L24 44C22 30 32 18 46 18z"
+    fill="#ffffff"
+  />
+  <path d="M73 55h164c-33 13-58 33-76 61H73z" fill="#f58220"/>
+  <path
+    d="M237 55h20v67c-43 18-62 53-62 108v78h-66v-78c0-78 32-139 108-175z"
+    fill="#ed1b35"
+  />
+  <path d="M160 116c19-28 44-48 77-61h20c-50 24-79 61-89 117h-62c9-22 26-42 54-56z" fill="#ffffff"/>
+  <text
+    x="65"
+    y="225"
+    fill="#008044"
+    font-family="Arial Black, Arial, sans-serif"
+    font-size="58"
+    font-weight="900"
+    letter-spacing="-3"
+  >ELEVEN</text>
+</svg>
